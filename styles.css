@@ -1,0 +1,47 @@
+   body {
+       font-family: Arial, sans-serif;
+       background-color: #ffe6f2; /* Latar belakang pink lembut */
+       color: #333;
+       text-align: center;
+       padding: 20px;
+       margin: 0;
+   }
+   header h1 {
+       color: #d63384; /* Judul pink gelap */
+       font-size: 2.5em;
+       margin-bottom: 20px;
+   }
+   img {
+       border-radius: 10px;
+       margin: 20px 0;
+       box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+   }
+   ul {
+       list-style-type: none; /* Menggunakan hati sebagai bullet */
+       padding: 0;
+       display: inline-block;
+       text-align: left;
+   }
+   ul li::before {
+       content: "❤️ ";
+       color: #ff69b4;
+   }
+   button {
+       background-color: #ff69b4; /* Tombol pink */
+       color: white;
+       border: none;
+       padding: 10px 20px;
+       font-size: 1.2em;
+       cursor: pointer;
+       border-radius: 5px;
+       margin-top: 20px;
+   }
+   button:hover {
+       background-color: #ff1493; /* Lebih gelap saat hover */
+   }
+   footer {
+       margin-top: 40px;
+       font-style: italic;
+       color: #666;
+   }
+   
